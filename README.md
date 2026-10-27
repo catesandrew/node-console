@@ -1,5 +1,7 @@
 # Reusable TUI Shell
 
+**Tags:** `cli` `tui`
+
 This repository is a reusable TypeScript CLI/TUI shell modeled after the architecture analyzed from `claude-code`.
 
 The goal is not to ship one product-specific experience. The goal is to preserve the architectural seams that make a large REPL-style TUI reusable:
